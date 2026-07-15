@@ -138,6 +138,3 @@ CarouselIndicator(
   library itself has **no** networking or image-loading dependency.
 - Colors follow Material 3 and support dynamic color on Android 12+.
 
-## License
-
-Released under the MIT License. Feel free to use it in your own projects.
