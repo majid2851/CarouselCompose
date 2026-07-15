@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Launch/base theme. Colors and typography for the running app are provided
+      by the Compose `CarouselComposeTheme` (see ui/theme). This XML theme only
+      needs to give the window a sensible, action-bar-free look before Compose
+      takes over.
+    -->
+    <style name="Theme.CarouselCompose" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
